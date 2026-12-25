@@ -1,4 +1,4 @@
-﻿// 钢盆小鲸鱼 Live2D 桌宠 — DSH Host plugin.
+// 钢盆小鲸鱼 Live2D 桌宠 — DSH Host plugin.
 //
 // Serves the Live2D runtime, the model and the pet glue script from this
 // package over the DSH web server, then asks the page to load the pet.
