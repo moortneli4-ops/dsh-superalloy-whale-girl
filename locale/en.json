@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Superalloy steel-helmet whale girl",
+    "description": "Turns the balance whale widget into a Live2D pet you can fling around: its own menu switches between the sprite and the Live2D model, and bubbles, balance, dragging and snapping keep working. Throw it and it keeps sliding, bounces off the window edges with a random steel-basin hit, shakes the UI and throws sparks and impact rings — the faster the hit, the harder it lands. Inertia, shake, amplitude, threshold and timbre hardness are all adjustable from the menu.",
+    "detail": "docs/DETAIL.md"
+  }
+}

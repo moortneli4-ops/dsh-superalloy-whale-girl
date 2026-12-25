@@ -1,0 +1,37 @@
+﻿{
+  "name": "dsh-superalloy-whale-girl",
+  "version": "1.4.3",
+  "private": true,
+  "type": "module",
+  "description": "超级钢盔鲸鱼娘 for the DSH web UI: a Live2D form for the balance whale widget (switchable from its own menu) with throw physics, wall bounces, impact shake, sparks and a synthesized steel-basin hit.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "live2d",
+    "pet",
+    "desktop-pet",
+    "dsh-whale-widget"
+  ],
+  "license": "LicenseRef-GPL-3.0-NC-CUSTOM-1.0",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Iron-basin whale">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3055"/>
+      <stop offset="1" stop-color="#0c1526"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#f2f5f9"/>
+      <stop offset="0.35" stop-color="#b9c3cf"/>
+      <stop offset="0.62" stop-color="#8b97a6"/>
+      <stop offset="1" stop-color="#d8dee6"/>
+    </linearGradient>
+    <linearGradient id="steelRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2f7"/>
+      <stop offset="1" stop-color="#93a0b0"/>
+    </linearGradient>
+    <linearGradient id="fin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb2f5"/>
+      <stop offset="1" stop-color="#2f5fb3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.28" r="0.65">
+      <stop offset="0" stop-color="#4e7fd6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#4e7fd6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#glow)"/>
+
+  <!-- whale tail behind the basin -->
+  <path d="M24.5 31.5c-2.6-6.4-8-11-9.6-7.2-1.6 3.9 4 8.3 9.6 7.2z" fill="url(#fin)"/>
+  <path d="M39.5 31.5c2.6-6.4 8-11 9.6-7.2 1.6 3.9-4 8.3-9.6 7.2z" fill="url(#fin)"/>
+
+  <!-- steel basin -->
+  <path d="M13.8 32.4h36.4l-3.6 15.2c-6 3.4-23.2 3.4-29.2 0z" fill="url(#steel)"/>
+  <path d="M16.6 35.6c4.6 2 26.2 2 30.8 0l-0.7 3.2c-5 2-24.4 2-29.4 0z" fill="#ffffff" opacity="0.35"/>
+  <ellipse cx="32" cy="32.3" rx="18.6" ry="4.9" fill="url(#steelRim)"/>
+  <ellipse cx="32" cy="32.3" rx="15.2" ry="3.4" fill="#5d6b7d"/>
+  <ellipse cx="32" cy="32.6" rx="14" ry="2.7" fill="#3c4a5c"/>
+
+  <!-- rim highlight -->
+  <path d="M15.6 30.2c3.6-2.6 12-4 16.4-4 4.4 0 12.8 1.4 16.4 4" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- basin handle -->
+  <path d="M24 27.6c0-5 3.6-8.4 8-8.4s8 3.4 8 8.4" fill="none" stroke="url(#steelRim)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
