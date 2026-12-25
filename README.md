@@ -34,7 +34,7 @@
 请用 plugin_manager 的 install_bundle 安装 <本仓库/解压目录的绝对路径>
 ```
 
-或者装打好的包（`exports/` 里的 `.tgz` / `.zip`）。装完 `Ctrl+R` 刷新页面。
+或者从 [Releases](https://github.com/moortneli4-ops/dsh-superalloy-whale-girl/releases/latest) 下载打好的包（`.zip` / `.tgz`）。装完 `Ctrl+R` 刷新页面。
 `pet.js` 与音效是每次请求现读的 —— 改文件不用重装。
 
 依赖：**必须装 `dsh-whale-widget`（报余额小鲸鱼）** 才能用形态切换和物理；
